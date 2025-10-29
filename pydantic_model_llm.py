@@ -5,6 +5,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import PydanticOutputParser
 from langchain.agents import create_tool_calling_agent, AgentExecutor
 
+# langchain.debug=True
 load_dotenv()
 llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash", temperature=0)
 
